@@ -25,9 +25,3 @@ Key Findings
 • Socioeconomic Class Shaped Survival Odds: First-class passengers survived at 63.0%, compared to 47.3% in Second class and 24.2% in Third class.
 • Age & Family Structure Mattered: Young children (under age 10) and passengers traveling in small families (2–4 members, 55%–72% survival) fared much better than solo travelers (30.4%) or large families of 5+ members (~16%).
 • Data Quality & Anomalies: Cabin has 77.1% missing values and Age has 19.9% missing values. Notable anomalies include $0.00 fares (likely crew or complimentary passes) and shared ticket numbers reflecting group bookings up to $512.33.
-
-How to Run
-
-1. Clone this repository or download titanic_eda.ipynb.
-2. Open the notebook in Jupyter Notebook, JupyterLab, or Google Colab.
-3. Ensure pandas, matplotlib, and seaborn are installed, then run all cells sequentially.
